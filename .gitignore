@@ -25,10 +25,15 @@ yarn-error.log*
 frontend/dist/
 frontend/.vite/
 
-# Database temporary journals
+# Database (SQLite reinitialised on startup – no need to commit)
+*.db
 *.db-shm
 *.db-wal
 *.db-journal
+
+# ML model binaries (retrained from sample data on startup)
+backend/saved_models/*.joblib
+backend/saved_models/*.pkl
 
 # OS & Editor
 .DS_Store
@@ -37,3 +42,4 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
+
