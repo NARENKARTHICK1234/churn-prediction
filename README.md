@@ -221,6 +221,8 @@ Open your browser at `http://localhost:5173`. Vite automatically proxies API req
 
 Built as part of the **ChurnIQ Retention Intelligence Platform** project.  
 Engineered with Python, FastAPI, React, TypeScript, Scikit-Learn, and Tailwind CSS.
-#   c h u r n - p r e d i c t i o n  
- #   c h u r n - p r e d i c t i o n  
+#   c h u r n - p r e d i c t i o n 
+ 
+ #   c h u r n - p r e d i c t i o n 
+ live demo url:https://churn-prediction-6cwg.onrender.com/
  
